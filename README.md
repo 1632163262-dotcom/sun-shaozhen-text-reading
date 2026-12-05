@@ -1,0 +1,23 @@
+# 孙绍振文本深度解读 Skill
+
+供初中语文备课试用。借鉴孙绍振的文本解读思路，从课文里的字句、情节、视角和结构着手，解释这些写法怎样影响阅读感受。当前为第六轮回归测试后的试用版。
+
+## 在 Codex 等支持 Skills 的 Agent 中使用
+
+把下面这句话连同链接发给你的 Agent。
+
+> 请从 https://github.com/1632163262-dotcom/sun-shaozhen-text-reading/tree/main/sun-shaozhen-text-reading 安装 `sun-shaozhen-text-reading` Skill，保留 SKILL.md 和整个 references 目录。装好后告诉我如何在当前客户端调用。
+
+安装后的问法示例
+
+> $sun-shaozhen-text-reading 《背影》为什么写到父亲「向左微倾」，紧接着就写「这时」我流泪？我把相关段落贴在下面。请从具体动作和叙述顺序解释。
+
+想接着备课，可以追加「先解读，再给我三个能带学生回到原句的课堂问题」。各客户端的安装目录和调用方式可能不同。也可以下载[仓库 ZIP](https://github.com/1632163262-dotcom/sun-shaozhen-text-reading/archive/refs/heads/main.zip)，解压后把同名 Skill 文件夹复制到 Codex 项目的 `.agents/skills/` 目录。
+
+## 在普通 AI 对话中使用
+
+打开[可复制的提示词](试用提示词.md)，把整段文字连同课文和问题粘贴到你的 AI 对话里。若你的 AI 能读网页，也可以先请它打开该提示词页面，并以其中的文字指导本次解读。
+
+## 怎么反馈
+
+欢迎通过[本仓库的 Issues](https://github.com/1632163262-dotcom/sun-shaozhen-text-reading/issues) 或你看到这份分享的原帖反馈。请告诉我你问了哪篇课文、哪一句解释有帮助，以及哪一句说得太满或证据不足。
